@@ -17,7 +17,7 @@ Aplikasi mobile *Galeri Foto* berbasis Flutter dan Supabase.
 
 ## Langkah Setup Supabase
 
-1. Buka [Supabase](https://www.google.com/search?q=https%3A%2F%2Fsupabase.com) lalu buat proyek baru (*New Project*).
+1. Buka [Supabase](https://supabase.com) lalu buat proyek baru (*New Project*).
 2. Masuk ke menu **SQL Editor** di dashboard proyek Supabase.
 3. Buka file `supabase/setup.sql` dari repositori ini, salin seluruh isinya ke **SQL Editor**, lalu klik **Run** untuk membuat:
     - Tabel `photos`
@@ -34,8 +34,8 @@ Aplikasi mobile *Galeri Foto* berbasis Flutter dan Supabase.
 1. **Clone repositori** ke komputer lokal:
 
    ```bash
-   git clone [URL_REPOSITORI_GITHUB]
-   cd [NAMA_FOLDER_PROYEK]
+   git clone https://github.com/Naufal-Labib/Galeri-Foto-Kelompok-6.git
+   cd Galeri-Foto-Kelompok-6
    ```
 
 2. **Siapkan file konfigurasi `env.json`** dengan menyalin dari `env.example.json`:
