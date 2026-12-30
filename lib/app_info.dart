@@ -1,1 +1,1 @@
-const appTitle = 'Galeri Foto Kelompok 6';
+const String appTitle = 'Galeri Foto – Labib';
